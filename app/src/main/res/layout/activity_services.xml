@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:background="@color/bg"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <include layout="@layout/partial_header_logo"/>
+
+    <ScrollView
+        android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout
+            android:orientation="vertical" android:padding="24dp"
+            android:layout_width="match_parent" android:layout_height="wrap_content">
+
+            <TextView
+                android:text="What do you need?"
+                android:textStyle="bold" android:textSize="22sp"
+                android:textColor="@color/text_main"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+            <Button
+                android:id="@+id/btnDiy"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="🧰 Fix it yourself (AI)"
+                android:textAllCaps="false"
+                android:textColor="@android:color/white"
+                android:background="@drawable/bg_button"
+                android:layout_margin="16dp"/>
+
+            <Button
+                android:id="@+id/btnPlumber"
+                android:text="Plumber" android:textAllCaps="false"
+                android:textColor="@android:color/white" android:background="@drawable/bg_button"
+                android:layout_marginTop="16dp"
+                android:layout_width="match_parent" android:layout_height="52dp"/>
+
+            <Button
+                android:id="@+id/btnElectrician"
+                android:text="Electrician" android:textAllCaps="false"
+                android:textColor="@android:color/white" android:background="@drawable/bg_button"
+                android:layout_marginTop="12dp"
+                android:layout_width="match_parent" android:layout_height="52dp"/>
+
+            <Button
+                android:id="@+id/btnMechanic"
+                android:text="Mechanic" android:textAllCaps="false"
+                android:textColor="@android:color/white" android:background="@drawable/bg_button"
+                android:layout_marginTop="12dp"
+                android:layout_width="match_parent" android:layout_height="52dp"/>
+
+            <Button
+                android:id="@+id/btnTowing"
+                android:text="Towing" android:textAllCaps="false"
+                android:textColor="@android:color/white" android:background="@drawable/bg_button"
+                android:layout_marginTop="12dp"
+                android:layout_width="match_parent" android:layout_height="52dp"/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

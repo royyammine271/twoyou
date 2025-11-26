@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:background="@color/bg"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <include layout="@layout/partial_header_logo"/>
+
+    <LinearLayout
+        android:orientation="vertical" android:padding="24dp"
+        android:layout_width="match_parent" android:layout_height="match_parent">
+
+        <TextView
+            android:text="Login"
+            android:textStyle="bold" android:textSize="26sp"
+            android:textColor="@color/text_main"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/etPhone"
+            android:hint="+961"
+            android:inputType="phone"
+            android:background="@drawable/bg_input"
+            android:layout_marginTop="16dp"
+            android:padding="14dp"
+            android:layout_width="match_parent" android:layout_height="48dp"/>
+
+        <EditText
+            android:id="@+id/etPassword"
+            android:hint="Password"
+            android:inputType="textPassword"
+            android:background="@drawable/bg_input"
+            android:layout_marginTop="12dp"
+            android:padding="14dp"
+            android:layout_width="match_parent" android:layout_height="48dp"/>
+
+        <Button
+            android:id="@+id/btnLogin"
+            android:text="Login"
+            android:textAllCaps="false"
+            android:textColor="@android:color/white"
+            android:background="@drawable/bg_button"
+            android:layout_marginTop="20dp"
+            android:layout_width="match_parent" android:layout_height="52dp"/>
+
+        <TextView
+            android:id="@+id/tvGoSignup"
+            android:text="Don’t have an account?  Sign Up"
+            android:textColor="@color/accent"
+            android:layout_marginTop="16dp"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    </LinearLayout>
+</LinearLayout>
